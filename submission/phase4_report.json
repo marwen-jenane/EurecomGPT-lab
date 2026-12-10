@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-uvispylsxq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-d6e19430-0553-4179-aec-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-41ee86",
+    "chat_replies": 3,
+    "instance": "bb2f3641",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " deared sup the the all, husband the tring.\n\nSEBASTIAN:\nIs am allong and wheret ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "8ff70398",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
